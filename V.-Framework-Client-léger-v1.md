@@ -72,9 +72,11 @@ Si on met de côté les envies et les "choix du coeurs", les seuls expériences 
 * Une architecture éprouvé
 * Un moteur de DI (injection de dépendances)
 * Une bonne documentation
+
 **Les moins**
 * La syntaxe complexe qui vient de l'usage de TypeScript.
 * Des mises à jour régulière (alterne 1 majeure avec 1 ou  mineur) qui peuvent poser des problèmes de migration.
+
 **Selon les points de vu**
 * "The Angular Way", il est difficile de sortir des sentiers battus. Une fois que vous faites votre application en Angular vous la faites jusqu’au bout en Angular. Certains verront ça comme une contrainte, d'autre comme avantage. Notre avis est que pour un projet communautaire et open-source, c'est plutôt une bonne chose d'avoir un framework qui "impose" une façon de faire, ça simplifiera la maintenance et contribuera à faciliter le travail en équipe.
 
@@ -89,6 +91,7 @@ Si on met de côté les envies et les "choix du coeurs", les seuls expériences 
 * Bibliothèque JavaScript 100% open source offrant de nombreuses mises à jour et améliorations au quotidien, en fonction des contributions des développeurs du monde entier.
 * Absolument léger, car les données stockées du côté utilisateur peuvent être facilement représentées simultanément du côté serveur.
 * La migration entre les versions est généralement très facile, avec Facebook fournissant des «codemods» pour automatiser une grande partie du processus.
+
 **Les moins**
 * Manque de documentation officielle - le développement ultrarapide de ReactJS ne laisse aucune place à la documentation appropriée qui est un peu chaotique à présent, de nombreux développeurs l'apportant individuellement sans aucune approche systématique;
 * React n'est pas avisé, ce qui signifie que les développeurs ont parfois trop de choix.
@@ -103,6 +106,7 @@ Si on met de côté les envies et les "choix du coeurs", les seuls expériences 
 * Intégration impressionnante. Vue.js peut être utilisé à la fois pour la création d'applications d'une page et pour les interfaces Web d'applications plus difficiles. L'essentiel est que des composants interactifs plus petits puissent être facilement intégrés à l'infrastructure existante sans aucun impact négatif sur l'ensemble du système.
 * Grande échelle. Vue.js peut aider à développer de très grands modèles réutilisables qui peuvent être créés sans temps supplémentaire, selon sa structure simple.
 * Petite taille. Vue.js peut peser environ 20 Ko, tout en conservant sa vitesse et sa flexibilité, ce qui lui permet d’atteindre de bien meilleures performances que d’autres cadres.
+
 **Les moins**
 * Manque de ressources. Vue.js a toujours une part de marché relativement petite par rapport à React ou Angular, ce qui signifie que le partage des connaissances dans ce cadre en est encore à ses débuts.
 * Risque de trop de flexibilité. Parfois, Vue.js pouvait rencontrer des problèmes lors de l’intégration dans des gros projets et il n’existait pas encore de solutions possibles, mais ces solutions viendront très bientôt.
