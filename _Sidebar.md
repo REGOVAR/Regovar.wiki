@@ -32,7 +32,7 @@ IV. Spécification
 V. Etudes
 1. Benchmark PostgresSQL
 2. Framework python (Flask vs Tornade vs aiohttp)
-3. [Framework Client léger](https://github.com/REGOVAR/Regovar/wiki/V.-Framework-Client-l%C3%A9ger-v1)
+3. [Framework Client léger](https://github.com/REGOVAR/Regovar/wiki/Framework-Client-l%C3%A9ger)
 4. [Discussions architecture v1](https://github.com/REGOVAR/Regovar/wiki/V.-Discussions-architecture-v1)
 5. Discussions architecture v2
 
