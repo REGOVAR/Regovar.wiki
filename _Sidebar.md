@@ -1,8 +1,6 @@
 [Home](https://github.com/REGOVAR/Regovar/wiki)
 
-I. Kit du nouvel arrivant
-1. Présentation de Regovar
-2. Liens utiles
+I. [Kit du nouvel arrivant](https://github.com/REGOVAR/Regovar/wiki/I.-Kit-du-nouvel-arrivant)
 
 II. Environnement de travail
 1. Organisation documentaire
@@ -34,10 +32,10 @@ IV. Spécification
 V. Etudes
 1. Benchmark PostgresSQL
 2. Framework python (Flask vs Tornade vs aiohttp)
-3. [Framework Client léger (reactJS vs Angular vs jQuery)](https://github.com/REGOVAR/Regovar/wiki/V.-Framework-Client-l%C3%A9ger-v1)
+3. [Framework Client léger](https://github.com/REGOVAR/Regovar/wiki/V.-Framework-Client-l%C3%A9ger-v1)
 4. [Discussions architecture v1](https://github.com/REGOVAR/Regovar/wiki/V.-Discussions-architecture-v1)
 5. Discussions architecture v2
 
-V. Annexes
+VI. Annexes
 1. Gestion des erreurs
 2. Gestion des logs
