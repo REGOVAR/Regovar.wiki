@@ -143,8 +143,8 @@ Au vu des points discutés précédemment, on peut dresser le tableau suivant. L
 
 Bien que très séduisant et prometteur, **Vue** souffre d'être le petit dernier arrivé. Sa communauté est moins grande, les projets moins nombreux et donc l'aide potentiel moins grande.
 
-**React** pèche surtout par le fait qu'il ne permet pas de faire tout ce dont on aura besoin pour le développement d'une application web. Il faura alors faire appel a d'autres framework ou brique logiciel pour palier à ce ce qui complexifiera le développement et la maintenance.
+**React** pèche surtout par le fait qu'il ne permet pas de faire tout ce dont on aura besoin pour le développement d'une application web. Il faura alors faire appel a d'autres framework ou brique logiciel pour palier à ce qui manque et complexifiera le développement et la maintenance.
 
-**Angular** est le plus gros et le plus complexe à prendre en main des 3 frameworks, mais il permet de tout faire, et sa popularité en fait d'office une référence auprès des bioinformaticiens qui n'ont pas forcément le temps pour étudier les autres technologies disponibles et qui vont donc naturellement se diriger vers les plus répandues. De fait, Angular est le plus souvent cité dans les offres d'emploi ou les papiers en bioinformatique.
+**Angular** est le plus gros et le plus complexe à prendre en main des 3 frameworks, mais il permet de tout faire, et sa popularité en fait d'office une référence auprès des bioinformaticiens. De fait, Angular est le plus souvent cité dans les offres d'emploi ou les papiers en bioinformatique.
 
 CHOIX FINAL : Angular
