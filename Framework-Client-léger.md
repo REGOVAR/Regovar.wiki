@@ -2,7 +2,7 @@
 * Présents : Anne-Sophie, Jérémie, Olivier, Cyrille
 * septembre - octobre 2018
 
-S'agissant d'une application web, et non d'un simple site web, il nous a paru évident d'opter directement pour l'usage d'un framework adapté et non le développement "traditionnel" des sites web dit "statiques". A l'heure actuelle, 3 frameworks suffisament matures sont utilisés par les géants du web et largement répandu à travers la toile:
+S'agissant d'une application web (Single Page Application), et non d'un simple site web, il est nécessaire d'opter pour un framework adapté et non développer "à l'ancienne" avec une navigation page par page. A l'heure actuelle, 3 frameworks suffisamment matures sont utilisés par les géants du web et largement répandu à travers la toile:
 * [Angular 2](https://angular.io/)
 * [React JS](https://reactjs.org/)
 * [Vue.JS](https://vuejs.org/)
@@ -23,8 +23,6 @@ Vue.js est un framework JavaScript open-source pour la construction d'interfaces
 
 
 ## Discussion
-
-Comme l'expérience sur ces frameworks au sein de l'équipe est réduite, Olivier via son travail a pu discuter avec d'autres développeurs spécialisés sur les technos Web. Une partie des ces discussions est retranscrite ici.
 
 ### License
 Bien que issue, le plus souvent, des laboratoires privés de grandes entreprises comme Facebook ou Google, ces 3 frameworks ont la grande qualité d'être **libre et open-source**, tout en étant maintenu par une grande communauté et des grandes entreprises IT.
@@ -72,12 +70,13 @@ Si on met de côté les envies et les "choix du coeurs", les seuls expériences 
 * Une architecture éprouvé
 * Un moteur de DI (injection de dépendances)
 * Une bonne documentation
+* Possibilité de convertir l'application web Angular en application Desktop pour Linux/Max/Windows avec [Electron](https://github.com/maximegris/angular-electron)
 
 **Les moins**
 * La syntaxe complexe qui vient de l'usage de TypeScript.
-* Des mises à jour régulière (alterne 1 majeure avec 1 ou  mineur) qui peuvent poser des problèmes de migration.
+* Des mises à jour qui peuvent poser des problèmes de migration.
 
-**Selon les points de vu**
+**Selon le point de vu**
 * "The Angular Way", il est difficile de sortir des sentiers battus. Une fois que vous faites votre application en Angular vous la faites jusqu’au bout en Angular. Certains verront ça comme une contrainte, d'autre comme avantage. Notre avis est que pour un projet communautaire et open-source, c'est plutôt une bonne chose d'avoir un framework qui "impose" une façon de faire, ça simplifiera la maintenance et contribuera à faciliter le travail en équipe.
 
 
